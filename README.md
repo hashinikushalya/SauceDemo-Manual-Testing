@@ -28,15 +28,15 @@ Test Environment
 - Application: SauceDemo Website
 
 Test Execution Summary
+| Metric | Result |
+|---|---:|
+| Total Test Cases | 20 |
+| Passed | 20 |
+| Failed | 0 |
+| Pending | 0 |
+| Pass Rate | 100% |
+| Confirmed Defects | 0 |
 
-Metric 
-
- Total Test Cases -20 
- Passed -20
- Failed -0 
- Pending -0
- Pass Rate -100% 
- Confirmed Defects -0
 
 Project Documents
 
