@@ -37,10 +37,12 @@ Test Execution Summary
 | Pass Rate | 100% |
 | Confirmed Defects | 0 |
 
-
-Project Documents
+ Project Documents
 
 The detailed Manual Testing Report is available in this repository.
 
+[View Manual Testing Report (PDF)](./SauceDemo_Manual_Testing_Report.pdf)
+
  Note
+
 Test results reflect the execution recorded by the tester.
